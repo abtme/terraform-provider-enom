@@ -35,6 +35,7 @@ syntax, is published on the
 | Resource | Description |
 |---|---|
 | [`enom_domain_nameservers`](docs/resources/domain_nameservers.md) | Manages the nameservers for an existing domain registration. |
+| [`enom_registered_nameserver`](docs/resources/registered_nameserver.md) | A name server registered at the registry (host object / glue) under a domain in the account. |
 
 ## Developing the provider
 

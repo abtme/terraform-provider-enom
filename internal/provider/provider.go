@@ -97,6 +97,7 @@ func (p *EnomProvider) Configure(ctx context.Context, req provider.ConfigureRequ
 func (p *EnomProvider) Resources(_ context.Context) []func() resource.Resource {
 	return []func() resource.Resource{
 		NewDomainNameserversResource,
+		NewRegisteredNameserverResource,
 	}
 }
 
